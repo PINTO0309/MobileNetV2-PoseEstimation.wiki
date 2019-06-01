@@ -53,7 +53,7 @@ python3 tf_pose/train2.py \
 --lr=0.001 \
 --quantdelay=0
 
-### Full Training
+### Full Step Training
 python3 tf_pose/train.py \
 --model=mobilenet_v2_1.4 \
 --datapath=dataset/annotations/ \
