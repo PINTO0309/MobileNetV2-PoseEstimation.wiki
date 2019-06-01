@@ -82,3 +82,7 @@ tflite_convert \
   --change_concat_input_ranges=false \
   --allow_nudging_weights_to_use_fast_gemm_kernel=true
 ```
+
+```bash
+edgetpu_compiler --out_dir models/train/test/tflite models/train/test/tflite/output_tflite_graph.tflite
+```
