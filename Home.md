@@ -55,7 +55,7 @@ python3 model_compression_quantize.py
 ```
 
 ```bash
-python3 freeze_graph \
+python3 freeze_graph.py \
   --input_graph=models/train/test/model-finalquant.pb \
   --input_checkpoint=models/train/test/model-finalquant-1 \
   --input_binary=true \
