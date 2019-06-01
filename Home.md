@@ -53,3 +53,14 @@ python3 tf_pose/train2.py \
 ```bash
 python3 model_compression_quantize.py
 ```
+
+```bash
+python3 freeze_graph \
+  --input_graph=models/train/test/model-finalquant.pb \
+  --input_checkpoint=models/train/test/model-finalquant-1 \
+  --input_binary=true \
+  --output_graph=models/train/test/model-finalquantfrozen.pb \
+  --output_node_names=Openpose/concat_stage7 \
+  --input_binary=True \
+  --clear_devices=True
+```
