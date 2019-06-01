@@ -48,3 +48,7 @@ python3 tf_pose/train2.py \
 --lr=0.001 \
 --quantdelay=0
 ```
+
+```bash
+python3 model_compression_quantize.py
+```
