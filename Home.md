@@ -58,7 +58,6 @@ python3 model_compression_quantize.py
 python3 freeze_graph.py \
   --input_graph=models/train/test/model-finalquant.pb \
   --input_checkpoint=models/train/test/model-finalquant-1 \
-  --input_binary=true \
   --output_graph=models/train/test/model-finalquantfrozen.pb \
   --output_node_names=Openpose/concat_stage7 \
   --input_binary=True \
