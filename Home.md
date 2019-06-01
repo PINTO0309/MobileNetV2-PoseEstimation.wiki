@@ -35,6 +35,8 @@ sed -i s/"(slim.batch_norm,): {'center': True, 'scale': True, 'is_training': Fal
 ```
 
 ```bash
+cd ../../..
+
 python3 tf_pose/train2.py \
 --model=mobilenet_v2_1.4 \
 --datapath=dataset/annotations/ \
