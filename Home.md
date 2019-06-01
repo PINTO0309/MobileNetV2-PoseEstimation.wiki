@@ -1,4 +1,7 @@
-Reference article.  
+Environment
+- Tensorflow v1.13.1
+
+Reference article  
 **https://github.com/NobuoTsukamoto/edge_tpu_mnist/blob/master/train/MNIST_fully_connected_feed.ipynb**
 
 ```bash
