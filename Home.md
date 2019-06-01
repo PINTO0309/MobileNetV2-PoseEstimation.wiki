@@ -98,7 +98,7 @@ cd tensorflow
 git checkout -b v1.13.1
 
 sudo bazel run tensorflow/lite/tools:visualize -- \
-${HOME}/git/MobileNetV2-PoseEstimation/models/train/test/tflite/ooutput_tflite_graph.tflite \
+${HOME}/git/MobileNetV2-PoseEstimation/models/train/test/tflite/output_tflite_graph.tflite \
 ${HOME}/git/MobileNetV2-PoseEstimation/models/train/test/tflite/model_viz_tflite.html
 
 sudo bazel run tensorflow/lite/tools:visualize -- \
