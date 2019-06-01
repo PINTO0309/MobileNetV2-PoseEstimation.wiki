@@ -30,6 +30,7 @@ wget https://storage.googleapis.com/mobilenet_v2/checkpoints/mobilenet_v2_1.4_22
 tar -xzvf mobilenet_v2_1.4_224.tgz;rm mobilenet_v2_1.4_224.tgz
 ```
 
+**`unsupported operand type(s) for +: 'NoneType' and 'float'` measures**
 ```bash
 sed -i s/"(slim.batch_norm,): {'center': True, 'scale': True, 'is_training': False},"/"(slim.batch_norm,): {'center': True, 'scale': True},"/ tf_pose/mobilenet/mobilenet_v2.py
 ```
