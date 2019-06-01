@@ -42,6 +42,7 @@ sed -i s/"(slim.batch_norm,): {'center': True, 'scale': True, 'is_training': Fal
 ```bash
 cd ../../..
 
+### 1 Step Training
 python3 tf_pose/train2.py \
 --model=mobilenet_v2_1.4 \
 --datapath=dataset/annotations/ \
@@ -51,6 +52,17 @@ python3 tf_pose/train2.py \
 --maxepoch=1 \
 --lr=0.001 \
 --quantdelay=0
+
+### Full Training
+python3 tf_pose/train.py \
+--model=mobilenet_v2_1.4 \
+--datapath=dataset/annotations/ \
+--imgpath=dataset/ \
+--batchsize=4 \
+--gpus=1 \
+--max-epoch=10 \
+--lr=0.001 \
+--quant-delay=17000
 ```
 
 ```bash
