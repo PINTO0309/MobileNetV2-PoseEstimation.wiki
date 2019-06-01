@@ -81,15 +81,5 @@ tflite_convert \
   --change_concat_input_ranges=false \
   --allow_nudging_weights_to_use_fast_gemm_kernel=true
 
-tflite_convert \
-  --output_file="models/train/test/tflite/output_tflite_graph.tflite" \
-  --graph_def_file="models/train/test/model-finalquantfrozen.pb" \
-  --inference_type=QUANTIZED_UINT8 \
-  --input_arrays="image" \
-  --output_arrays="Openpose/concat_stage7" \
-  --mean_values=128 \
-  --std_dev_values=128 \
-  --input_shapes=1,368,432,3 \
-  --change_concat_input_ranges=false \
-  --allow_nudging_weights_to_use_fast_gemm_kernel=true
+
 ```
