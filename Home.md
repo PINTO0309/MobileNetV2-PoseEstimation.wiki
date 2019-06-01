@@ -62,7 +62,7 @@ python3 tf_pose/train.py \
 --gpus=1 \
 --max-epoch=10 \
 --lr=0.001 \
---quant-delay=17000
+--quant-delay=18500
 ```
 
 ```bash
