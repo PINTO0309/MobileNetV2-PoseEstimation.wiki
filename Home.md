@@ -7,7 +7,7 @@ python3 tf_pose/train2.py \
 --imgpath=dataset/ \
 --batchsize=1 \
 --gpus=1 \
---max-epoch=1 \
+--maxepoch=1 \
 --lr=0.001 \
---quant-delay=0
+--quantdelay=0
 ```
