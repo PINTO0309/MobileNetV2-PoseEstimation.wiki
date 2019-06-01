@@ -88,3 +88,13 @@ edgetpu_compiler \
 --out_dir models/train/test/tflite \
 models/train/test/tflite/output_tflite_graph.tflite
 ```
+
+```bash
+git clone -b v1.13.1 https://github.com/tensorflow/tensorflow.git
+cd tensorflow
+git checkout -b v1.13.1
+
+sudo bazel run tensorflow/lite/tools:visualize -- \
+${HOME}/git/MobileNetV2-PoseEstimation/models/train/test/tflite/output_tflite_graph_edgetpu.tflite \
+model_viz.html
+```
