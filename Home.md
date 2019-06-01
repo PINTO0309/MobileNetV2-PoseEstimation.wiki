@@ -1,7 +1,7 @@
 Welcome to the MobileNetV2-PoseEstimation wiki!
 
 ```console
-python3 tf_pose/train.py \
+python3 tf_pose/train2.py \
 --model=mobilenet_v2_1.4 \
 --datapath=dataset/annotations/ \
 --imgpath=dataset/ \
