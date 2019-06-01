@@ -63,4 +63,4 @@ python3 freeze_graph.py \
   --input_binary=True \
   --clear_devices=True
 ```
-![graph_image](https://drive.google.com/open?id=1me6OSyB4Xyng6spWfdoMZUzUIKfyKLnr)
+![graph_image](https://yahoo.jp/box/Ffxp1Z)
