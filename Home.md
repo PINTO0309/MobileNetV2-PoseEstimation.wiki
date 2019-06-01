@@ -64,3 +64,4 @@ python3 freeze_graph.py \
   --clear_devices=True
 ```
 ![graph_image](https://yahoo.jp/box/Ffxp1Z)
+<img src="https://yahoo.jp/box/Ffxp1Z" alt="graph_image" width="100%">
