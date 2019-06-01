@@ -60,9 +60,9 @@ python3 tf_pose/train.py \
 --imgpath=dataset/ \
 --batchsize=4 \
 --gpus=1 \
---maxepoch=5 \
+--maxepoch=1 \
 --lr=0.001 \
---quantdelay=130000
+--quantdelay=18000
 ```
 
 ```bash
