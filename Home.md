@@ -1,4 +1,5 @@
-Welcome to the MobileNetV2-PoseEstimation wiki!
+Reference article.  
+**https://github.com/NobuoTsukamoto/edge_tpu_mnist/blob/master/train/MNIST_fully_connected_feed.ipynb**
 
 ```bash
 mkdir dataset;cd dataset
