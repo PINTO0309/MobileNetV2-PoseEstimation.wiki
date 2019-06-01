@@ -105,6 +105,8 @@ models/train/test/tflite/output_tflite_graph.tflite
 ```
 
 ```bash
+wget https://github.com/PINTO0309/Bazel_bin/raw/master/0.19.2/Ubuntu1604_x86_64/install.sh
+./install.sh
 git clone -b v1.13.1 https://github.com/tensorflow/tensorflow.git
 cd tensorflow
 git checkout -b v1.13.1
