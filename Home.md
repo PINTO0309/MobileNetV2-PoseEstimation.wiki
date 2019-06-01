@@ -84,5 +84,7 @@ tflite_convert \
 ```
 
 ```bash
-edgetpu_compiler --out_dir models/train/test/tflite models/train/test/tflite/output_tflite_graph.tflite
+edgetpu_compiler \
+--out_dir models/train/test/tflite \
+models/train/test/tflite/output_tflite_graph.tflite
 ```
