@@ -65,7 +65,7 @@ python3 freeze_graph.py \
   --input_binary=True \
   --clear_devices=True
 ```
-**[graph_image - model-finalquantfrozen.pb](https://drive.google.com/open?id=1yAMs56G5Tn6_wJVIBnJwofIhX8BVbGjC)**
+**[graph_image - model-finalquantfrozen.pb](https://drive.google.com/open?id=1g2D7FgmxMg6B5v7Y7Bd41IHnhfGDT1vU)**
 
 ```bash
 mkdir -p models/train/test/tflite
