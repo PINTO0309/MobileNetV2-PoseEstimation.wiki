@@ -123,3 +123,6 @@ sudo bazel run tensorflow/lite/tools:visualize -- \
 ${HOME}/git/MobileNetV2-PoseEstimation/models/train/test/tflite/output_tflite_graph_edgetpu.tflite \
 ${HOME}/git/MobileNetV2-PoseEstimation/models/train/test/tflite/model_viz_tpu.html
 ```
+
+## TPU model - Graph image
+![TPUmodel](https://yahoo.jp/box/giDdOx)
