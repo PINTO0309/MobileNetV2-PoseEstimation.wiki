@@ -1,9 +1,12 @@
-Environment
+# Quantization-aware training
+## Environment
 - Ubuntu 16.04 x86_64
 - Tensorflow v1.13.1
 
-Reference article  
+## Reference article  
 **https://github.com/NobuoTsukamoto/edge_tpu_mnist/blob/master/train/MNIST_fully_connected_feed.ipynb**
+
+## Procedure
 
 ```bash
 mkdir dataset;cd dataset
