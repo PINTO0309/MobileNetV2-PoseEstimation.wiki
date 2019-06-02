@@ -1,4 +1,5 @@
 Environment
+- Ubuntu 16.04 x86_64
 - Tensorflow v1.13.1
 
 Reference article  
