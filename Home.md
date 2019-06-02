@@ -124,6 +124,9 @@ ${HOME}/git/MobileNetV2-PoseEstimation/models/train/test/tflite/output_tflite_gr
 ${HOME}/git/MobileNetV2-PoseEstimation/models/train/test/tflite/model_viz_tpu.html
 ```
 
+## TFLite model - Graph structure
+![TFLitestructure](https://yahoo.jp/box/L4uk1x)
+
 ## TPU model - Graph image
 ![TPUmodel](https://yahoo.jp/box/giDdOx)
 
