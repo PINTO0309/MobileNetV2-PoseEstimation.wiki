@@ -145,8 +145,8 @@ sudo bazel build tensorflow/tools/graph_transforms:transform_graph
 
 #RealDiv= p/256, Sub= p-0.5
 sudo bazel-bin/tensorflow/tools/graph_transforms/transform_graph \
-  --in_graph="models/train/test/checkpoints_no_quantization/cmu-model-finalfrozen.pb" \
-  --out_graph="models/train/test/checkpoints_no_quantization/cmu-model-finalfrozenc.pb" \
+  --in_graph="${HOME}/git/MobileNetV2-PoseEstimation/models/train/test/checkpoints_no_quantization/cmu-model-finalfrozen.pb" \
+  --out_graph="${HOME}/git/MobileNetV2-PoseEstimation/models/train/test/checkpoints_no_quantization/cmu-model-finalfrozenc.pb" \
   --inputs="image" \
   --outputs="Openpose/concat_stage7" \
   --transforms='
@@ -155,16 +155,16 @@ sudo bazel-bin/tensorflow/tools/graph_transforms/transform_graph \
 
 #RealDiv= p/256, Sub= p-0.5
 sudo bazel-bin/tensorflow/tools/graph_transforms/transform_graph \
-  --in_graph="models/train/test/checkpoints_no_quantization/cmu-model-finalfrozen.pb" \
-  --out_graph="models/train/test/checkpoints_no_quantization/cmu-model-finalfrozenc.pb" \
+  --in_graph="${HOME}/git/MobileNetV2-PoseEstimation/models/train/test/checkpoints_no_quantization/cmu-model-finalfrozen.pb" \
+  --out_graph="${HOME}/git/MobileNetV2-PoseEstimation/models/train/test/checkpoints_no_quantization/cmu-model-finalfrozenc.pb" \
   --inputs="image" \
   --outputs="Openpose/concat_stage7" \
   --transforms='remove_nodes(op=RealDiv, op=Sub)'
 
 #RealDiv= p/256, Sub= p-0.5
 sudo bazel-bin/tensorflow/tools/graph_transforms/transform_graph \
-  --in_graph="models/train/test/checkpoints_no_quantization/cmu-model-finalfrozen.pb" \
-  --out_graph="models/train/test/checkpoints_no_quantization/cmu-model-finalfrozenc.pb" \
+  --in_graph="${HOME}/git/MobileNetV2-PoseEstimation/models/train/test/checkpoints_no_quantization/cmu-model-finalfrozen.pb" \
+  --out_graph="${HOME}/git/MobileNetV2-PoseEstimation/models/train/test/checkpoints_no_quantization/cmu-model-finalfrozenc.pb" \
   --inputs="image" \
   --outputs="Openpose/concat_stage7" \
   --transforms='
