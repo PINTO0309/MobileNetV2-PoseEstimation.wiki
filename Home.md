@@ -144,7 +144,7 @@ git checkout -b v1.13.1
 sudo bazel build tensorflow/tools/graph_transforms:transform_graph
 
 #RealDiv= p/256, Sub= p-0.5
-sudo bazel-bin/tensorflow/tools/graph_transforms/transform_graph/transform_graph \
+sudo bazel-bin/tensorflow/tools/graph_transforms/transform_graph \
   --in_graph="models/train/test/checkpoints_no_quantization/cmu-model-finalfrozen.pb" \
   --out_graph="models/train/test/checkpoints_no_quantization/cmu-model-finalfrozenc.pb" \
   --inputs="image" \
@@ -154,7 +154,7 @@ sudo bazel-bin/tensorflow/tools/graph_transforms/transform_graph/transform_graph
   remove_nodes(op=RealDiv, op=Sub)'
 
 #RealDiv= p/256, Sub= p-0.5
-sudo bazel-bin/tensorflow/tools/graph_transforms/transform_graph/transform_graph \
+sudo bazel-bin/tensorflow/tools/graph_transforms/transform_graph \
   --in_graph="models/train/test/checkpoints_no_quantization/cmu-model-finalfrozen.pb" \
   --out_graph="models/train/test/checkpoints_no_quantization/cmu-model-finalfrozenc.pb" \
   --inputs="image" \
@@ -162,7 +162,7 @@ sudo bazel-bin/tensorflow/tools/graph_transforms/transform_graph/transform_graph
   --transforms='remove_nodes(op=RealDiv, op=Sub)'
 
 #RealDiv= p/256, Sub= p-0.5
-sudo bazel-bin/tensorflow/tools/graph_transforms/transform_graph/transform_graph \
+sudo bazel-bin/tensorflow/tools/graph_transforms/transform_graph \
   --in_graph="models/train/test/checkpoints_no_quantization/cmu-model-finalfrozen.pb" \
   --out_graph="models/train/test/checkpoints_no_quantization/cmu-model-finalfrozenc.pb" \
   --inputs="image" \
