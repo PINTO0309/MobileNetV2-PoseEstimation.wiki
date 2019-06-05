@@ -132,3 +132,61 @@ ${HOME}/git/MobileNetV2-PoseEstimation/models/train/test/tflite/model_viz_tpu.ht
 
 ## TPU model - Graph structure
 ![TPUstructure](https://yahoo.jp/box/VII8Lu)
+
+## Apendix
+```
+### Tensorflow v1.13.1
+
+git clone -b v1.13.1 https://github.com/tensorflow/tensorflow.git
+cd tensorflow
+git checkout -b v1.13.1
+
+sudo bazel build tensorflow/tools/graph_transforms:transform_graph
+
+#RealDiv= p/256, Sub= p-0.5
+sudo bazel-bin/tensorflow/tools/graph_transforms/transform_graph/transform_graph \
+  --in_graph="models/train/test/checkpoints_no_quantization/cmu-model-finalfrozen.pb" \
+  --out_graph="models/train/test/checkpoints_no_quantization/cmu-model-finalfrozenc.pb" \
+  --inputs="image" \
+  --outputs="Openpose/concat_stage7" \
+  --transforms='
+  strip_unused_nodes(type=float, shape="1,368,656,3")
+  remove_nodes(op=RealDiv, op=Sub)'
+
+#RealDiv= p/256, Sub= p-0.5
+sudo bazel-bin/tensorflow/tools/graph_transforms/transform_graph/transform_graph \
+  --in_graph="models/train/test/checkpoints_no_quantization/cmu-model-finalfrozen.pb" \
+  --out_graph="models/train/test/checkpoints_no_quantization/cmu-model-finalfrozenc.pb" \
+  --inputs="image" \
+  --outputs="Openpose/concat_stage7" \
+  --transforms='remove_nodes(op=RealDiv, op=Sub)'
+
+#RealDiv= p/256, Sub= p-0.5
+sudo bazel-bin/tensorflow/tools/graph_transforms/transform_graph/transform_graph \
+  --in_graph="models/train/test/checkpoints_no_quantization/cmu-model-finalfrozen.pb" \
+  --out_graph="models/train/test/checkpoints_no_quantization/cmu-model-finalfrozenc.pb" \
+  --inputs="image" \
+  --outputs="Openpose/concat_stage7" \
+  --transforms='
+  strip_unused_nodes(type=float, shape="1,368,656,3")
+  remove_nodes(op=RealDiv, op=Sub)
+  fold_constants(ignore_errors=true)
+  fold_batch_norms
+  fold_old_batch_norms
+  quantize_weights
+  quantize_nodes'
+
+tflite_convert \
+  --output_file="models/train/test/tflite/output_tflite_graph.tflite" \
+  --graph_def_file="models/train/test/checkpoints_no_quantization/cmu-model-finalfrozen.pb" \
+  --inference_type=QUANTIZED_UINT8 \
+  --input_arrays="image" \
+  --output_arrays="Openpose/concat_stage7" \
+  --default_ranges_min=0 \
+  --default_ranges_max=6 \
+  --mean_values=128 \
+  --std_dev_values=128 \
+  --input_shapes=1,368,656,3 \
+  --change_concat_input_ranges=false \
+  --allow_nudging_weights_to_use_fast_gemm_kernel=true
+```
