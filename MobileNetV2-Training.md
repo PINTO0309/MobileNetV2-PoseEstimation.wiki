@@ -6,6 +6,16 @@ mkdir -p /media/b920405/Windows/datasets/coco/dataset
 cd /media/b920405/Windows/datasets/coco/dataset
 ```
 
+https://drive.google.com/file/d//view?usp=sharing
+
+```
+curl -sc /tmp/cookie "https://drive.google.com/uc?export=download&id=1P5pir4LVhev_S1Yvu_K3q_hGERAcFpg6" > /dev/null
+CODE="$(awk '/_warning_/ {print $NF}' /tmp/cookie)"
+curl -Lb /tmp/cookie "https://drive.google.com/uc?export=download&confirm=${CODE}&id=1P5pir4LVhev_S1Yvu_K3q_hGERAcFpg6" -o annotations_trainval2017.zip
+unzip annotations_trainval2017.zip
+rm annotations_trainval2017.zip
+```
+
 ```
 curl -sc /tmp/cookie "https://drive.google.com/uc?export=download&id=1llUu6071hd0QY2DY5vs_7VPaceI7EVst" > /dev/null
 CODE="$(awk '/_warning_/ {print $NF}' /tmp/cookie)"
