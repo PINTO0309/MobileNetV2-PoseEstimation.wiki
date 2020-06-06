@@ -6,8 +6,6 @@ mkdir -p /media/b920405/Windows/datasets/coco/dataset
 cd /media/b920405/Windows/datasets/coco/dataset
 ```
 
-https://drive.google.com/file/d//view?usp=sharing
-
 ```
 curl -sc /tmp/cookie "https://drive.google.com/uc?export=download&id=1P5pir4LVhev_S1Yvu_K3q_hGERAcFpg6" > /dev/null
 CODE="$(awk '/_warning_/ {print $NF}' /tmp/cookie)"
