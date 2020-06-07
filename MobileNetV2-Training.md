@@ -50,6 +50,11 @@ python3 run_checkpoint.py \
   --model=mobilenet_v2_1.0 \
   --resize=432x368
 ```
+```
+python3 run_checkpoint.py \
+  --model=mobilenet_v2_1.0 \
+  --resize=256x256
+```
 
 ```
 python3 -m tensorflow.python.tools.freeze_graph \
