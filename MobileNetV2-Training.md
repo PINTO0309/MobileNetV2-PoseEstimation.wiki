@@ -58,7 +58,7 @@ python3 tf_pose/train.py \
         loader = tf.train.Saver(net.restorable_variables())
         loader.restore(sess, 'models/train/test/model_latest-370000')
 
-        tf.train.write_graph(sess.graph_def, './tmp', 'graph.pbtxt', as_text=True)
+        tf.train.write_graph(sess.graph_def, 'models/train/test', 'graph.pbtxt', as_text=True)
 ```
 
 ```
@@ -74,7 +74,7 @@ python3 run_checkpoint.py \
 
 ```
 python3 -m tensorflow.python.tools.freeze_graph \
-  --input_graph=./tmp/graph.pbtxt \
+  --input_graph=models/train/test/graph.pbtxt \
   --output_graph=models/train/test/frozen_graph.pb \
   --input_checkpoint=models/train/test/model_latest-370000 \
   --output_node_names="Openpose/concat_stage7"
