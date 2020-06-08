@@ -46,6 +46,17 @@ python3 tf_pose/train.py \
 ```
 
 ```
+python3 tf_pose/train.py \
+  --model=mobilenet_v2_0.5 \
+  --datapath=/media/b920405/Windows/datasets/coco/dataset/annotations/ \
+  --imgpath=/media/b920405/Windows/datasets/coco/dataset/ \
+  --batchsize=2 \
+  --gpus=1 \
+  --max-epoch=10 \
+  --lr=0.001
+```
+
+```
 sed -i s/"(slim.batch_norm,): {'center': True, 'scale': True},"/"(slim.batch_norm,): {'center': True, 'scale': True, 'is_training': False},"/ tf_pose/mobilenet/mobilenet_v2.py
 ```
 
