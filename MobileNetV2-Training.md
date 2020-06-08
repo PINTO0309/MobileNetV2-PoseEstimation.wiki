@@ -95,8 +95,8 @@ bazel build tensorflow/tools/graph_transforms:transform_graph
 bazel-bin/tensorflow/tools/graph_transforms/transform_graph \
     --in_graph=${HOME}/git/tf-pose-estimation/models/train/test/frozen_graph.pb \
     --out_graph=${HOME}/git/tf-pose-estimation/models/train/test/frozen_graph_opt.pb \
-    --inputs='image:0' \
-    --outputs='Openpose/concat_stage7:0' \
+    --inputs='image' \
+    --outputs='Openpose/concat_stage7' \
     --transforms='
     strip_unused_nodes(type=float, shape="1,320,256,3")
     fold_old_batch_norms
