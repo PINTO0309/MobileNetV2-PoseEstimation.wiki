@@ -46,6 +46,10 @@ python3 tf_pose/train.py \
 ```
 
 ```
+sed -i s/"(slim.batch_norm,): {'center': True, 'scale': True},"/"(slim.batch_norm,): {'center': True, 'scale': True, 'is_training': False},"/ tf_pose/mobilenet/mobilenet_v2.py
+```
+
+```
     with tf.Session(config=config) as sess:
         loader = tf.train.Saver(net.restorable_variables())
         loader.restore(sess, pretrain_path)
@@ -70,6 +74,10 @@ python3 run_checkpoint.py \
 python3 run_checkpoint.py \
   --model=mobilenet_v2_1.0 \
   --resize=256x256
+```
+
+```
+sed -i s/"(slim.batch_norm,): {'center': True, 'scale': True, 'is_training': False},"/"(slim.batch_norm,): {'center': True, 'scale': True},"/ tf_pose/mobilenet/mobilenet_v2.py
 ```
 
 ```
