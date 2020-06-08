@@ -98,7 +98,7 @@ bazel-bin/tensorflow/tools/graph_transforms/transform_graph \
     --inputs='image:0' \
     --outputs='Openpose/concat_stage7:0' \
     --transforms='
-    strip_unused_nodes(type=float, shape="1,256,256,3")
+    strip_unused_nodes(type=float, shape="1,320,256,3")
     fold_old_batch_norms
     fold_batch_norms
     fold_constants(ignoreError=False)
