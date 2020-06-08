@@ -79,3 +79,19 @@ python3 -m tensorflow.python.tools.freeze_graph \
   --input_checkpoint=models/train/test/model_latest-370000 \
   --output_node_names="Openpose/concat_stage7"
 ```
+
+```
+git clone -b v1.15.2 https://github.com/tensorflow/tensorflow.git && cd tensorflow
+bazel build tensorflow/tools/graph_transforms:transform_graph
+bazel-bin/tensorflow/tools/graph_transforms/transform_graph \
+    --in_graph=models/train/test/frozen_graph.pb \
+    --out_graph=models/train/test/frozen_graph_opt.pb \
+    --inputs='image:0' \
+    --outputs='Openpose/concat_stage7:0' \
+    --transforms='
+    strip_unused_nodes(type=float, shape="1,256,256,3")
+    fold_old_batch_norms
+    fold_batch_norms
+    fold_constants(ignoreError=False)
+    remove_nodes(op=Identity, op=CheckNumerics)'
+```
