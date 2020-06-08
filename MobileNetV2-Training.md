@@ -81,11 +81,12 @@ python3 -m tensorflow.python.tools.freeze_graph \
 ```
 
 ```
-git clone -b v1.15.2 https://github.com/tensorflow/tensorflow.git && cd tensorflow
+git clone -b v1.15.2 https://github.com/tensorflow/tensorflow.git
+cd tensorflow
 bazel build tensorflow/tools/graph_transforms:transform_graph
 bazel-bin/tensorflow/tools/graph_transforms/transform_graph \
-    --in_graph=models/train/test/frozen_graph.pb \
-    --out_graph=models/train/test/frozen_graph_opt.pb \
+    --in_graph=${HOME}/git/tf-pose-estimation/models/train/test/frozen_graph.pb \
+    --out_graph=${HOME}/git/tf-pose-estimation/models/train/test/frozen_graph_opt.pb \
     --inputs='image:0' \
     --outputs='Openpose/concat_stage7:0' \
     --transforms='
