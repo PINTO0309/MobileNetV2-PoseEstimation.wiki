@@ -73,7 +73,7 @@ python3 run_checkpoint.py \
 ```
 python3 run_checkpoint.py \
   --model=mobilenet_v2_1.0 \
-  --resize=256x256
+  --resize=320x256
 ```
 
 ```
